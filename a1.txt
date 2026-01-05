@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 SMRIT SINHA
+=======
+smriti sinha 
+>>>>>>> feature-2
