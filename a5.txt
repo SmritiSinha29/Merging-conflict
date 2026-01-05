@@ -1,3 +1,7 @@
 hello
 Smriti sinha
+<<<<<<< HEAD
 hi
+=======
+a5.txt already modified in master branch
+>>>>>>> feature-2

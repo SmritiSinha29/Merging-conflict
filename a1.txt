@@ -1,6 +1,10 @@
 hello
 <<<<<<< HEAD
+<<<<<<< HEAD
 Smriti sinha c4
 =======
 SMRIT SINHA
 >>>>>>> feature-1
+=======
+smriti sinha 
+>>>>>>> feature-2
