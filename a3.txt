@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 hihello
+=======
+hello
+Smriti sinha
+>>>>>>> feature-1a

@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 hii
+=======
+Smriti sinha
+>>>>>>> feature-1a
